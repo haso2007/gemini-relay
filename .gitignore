@@ -1,0 +1,8 @@
+node_modules/
+logs/
+state/
+*.log
+*.pid
+.env
+skills/gemini-skill/gemini-image/
+.DS_Store

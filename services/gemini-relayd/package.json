@@ -1,0 +1,10 @@
+{
+  "name": "gemini-relayd",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Local Gemini relay daemon for low-token transparent chat mode",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

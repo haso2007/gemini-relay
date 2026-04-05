@@ -6,3 +6,6 @@ state/
 .env
 skills/gemini-skill/gemini-image/
 .DS_Store
+
+__pycache__/
+*.pyc
